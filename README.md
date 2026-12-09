@@ -104,39 +104,40 @@ News and macro sentiment data now lives separately in
 
 _Auto-generated on each publish — do not edit manually._
 
-**Last generated:** 2026-11-27T01:40:05.880946Z
-**Latest complete UTC day:** 2026-11-26
-**Coverage:** 2017-08-17 → 2026-11-26
+**Last generated:** 2026-12-09T05:44:14.359857Z
+**Latest complete UTC day:** 2026-12-08
+**Coverage:** 2017-08-17 → 2026-12-08
 
 | Metric | Value |
 |--------|-------|
 | Symbols | 10 |
 | Intervals | 8 |
-| Parquet files | 7,870 |
-| Total 1m candles | 42,788,223 |
+| Parquet files | 7,940 |
+| Total 1m candles | 42,961,013 |
 
 **Per-symbol 1m candle counts:**
 
 | Symbol | Candles | Earliest |
 |--------|---------|----------|
-| BTCUSDT | 4,862,391 | 2017-08-17 |
-| ETHUSDT | 4,862,395 | 2017-08-17 |
-| SOLUSDT | 3,299,866 | 2020-08-11 |
-| BNBUSDT | 4,746,027 | 2017-11-06 |
-| XRPUSDT | 4,490,312 | 2018-05-04 |
-| TRXUSDT | 4,435,392 | 2018-06-11 |
-| DOGEUSDT | 3,878,010 | 2019-07-05 |
-| ZECUSDT | 4,030,236 | 2019-03-21 |
-| ADAUSDT | 4,515,199 | 2018-04-17 |
-| BCHUSDT | 3,668,395 | 2019-11-28 |
+| BTCUSDT | 4,879,670 | 2017-08-17 |
+| ETHUSDT | 4,879,674 | 2017-08-17 |
+| SOLUSDT | 3,317,145 | 2020-08-11 |
+| BNBUSDT | 4,763,306 | 2017-11-06 |
+| XRPUSDT | 4,507,591 | 2018-05-04 |
+| TRXUSDT | 4,452,671 | 2018-06-11 |
+| DOGEUSDT | 3,895,289 | 2019-07-05 |
+| ZECUSDT | 4,047,515 | 2019-03-21 |
+| ADAUSDT | 4,532,478 | 2018-04-17 |
+| BCHUSDT | 3,685,674 | 2019-11-28 |
 
-**Latest day (2026-11-26):**
+**Latest day (2026-12-08):**
 
 | Metric | Value |
 |--------|-------|
 | 1m candles | 14,400 |
 | Files updated | 10 |
 <!-- AUTO-STATS END -->
+
 
 
 
